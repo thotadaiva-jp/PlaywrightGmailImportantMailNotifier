@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Gmail Important Mail Notifier Suite">
+
+    <test name="Gmail Notification Test">
+
+        <classes>
+            <class name="com.PlaywrightGmailImportantMailNotifier.runners.TestRunner"/>
+        </classes>
+
+    </test>
+
+</suite>

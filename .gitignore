@@ -1,0 +1,13 @@
+target/
+logs/
+reports/
+user-data-dir/
+
+.classpath
+.project
+.settings/
+
+.idea/
+.vscode/
+
+*.log
